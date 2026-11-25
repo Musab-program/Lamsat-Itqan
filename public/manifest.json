@@ -1,0 +1,19 @@
+{
+  "name": "مؤسسة لمسة إتقان للمقاولات العامة",
+  "short_name": "لمسة إتقان",
+  "description": "مؤسسة لمسة إتقان للمقاولات العامة بالرياض — دهانات، عوازل، ديكورات، ترميم، بناء مجالس، وسواتر ومظلات بأعلى معايير الجودة.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#0D1611",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

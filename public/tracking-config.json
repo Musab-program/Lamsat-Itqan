@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "googleSearchConsoleVerification": "",
+  "gtmId": "",
+  "ga4Id": "",
+  "googleAdsId": "",
+  "googleAdsConversionLabel": "",
+  "googleAdsWhatsAppLabel": "",
+  "googleAdsCallLabel": "",
+  "googleAdsFormLabel": "",
+  "metaPixelId": "",
+  "tiktokPixelId": "",
+  "trackWhatsApp": true,
+  "trackCalls": true,
+  "trackForms": true
+}
