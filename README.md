@@ -4,6 +4,37 @@
 
 ---
 
+## 📸 لقطات شاشة من الموقع (`Screenshots`)
+
+> ملاحظة: مجلد `docs/screenshots/` مخصص للتوثيق على `GitHub` فقط ولا يدخل نهائياً ضمن ملفات الإنتاج النهائية في مجلد `out/` عند البناء (`npm run build`).
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/01-home-hero.jpg" width="210" alt="الواجهة الرئيسية - مؤسسة لمسة إتقان" />
+      <br />
+      <sub><b>الواجهة الرئيسية والهيرو</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/02-mobile-menu.jpg" width="210" alt="القائمة الجانبية للجوال" />
+      <br />
+      <sub><b>القائمة الجانبية للجوال</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/03-services-cards.jpg" width="210" alt="بطاقات الخدمات المتخصصة" />
+      <br />
+      <sub><b>بطاقات الخدمات الست</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/04-quote-contact.jpg" width="210" alt="نموذج طلب التسعيرة والواتساب" />
+      <br />
+      <sub><b>نموذج التسعيرة والواتساب</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🌟 نظرة عامة ومميزات الموقع
 
 - **الهوية البصرية الفاخرة (`Dark Luxury Olive & Brushed Bronze`):**
@@ -59,6 +90,8 @@
 ## 📁 هيكل المشروع (`Project Structure`)
 
 ```text
+├── docs/
+│   └── screenshots/                  # لقطات شاشة التوثيق (للعرض في GitHub فقط ولا تدخل في out/)
 ├── public/
 │   ├── images/
 │   │   ├── icon.png                  # شعار المؤسسة (512x512)
