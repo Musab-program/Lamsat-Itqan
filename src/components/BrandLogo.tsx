@@ -8,7 +8,7 @@ export default function BrandLogo({ className = 'w-11 h-11' }: BrandLogoProps) {
   return (
     <img
       src="/images/icon.png"
-      alt="شعار مؤسسة لمسة إتقان للمقاولات العامة"
+      alt="شعار لمسة إتقان للمقاولات العامة"
       className={`object-cover object-center select-none ${className}`}
     />
   );

@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent';
 import { notFound } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: 'دهانات بالرياض | تنفيذ جميع أنواع الدهانات',
+  title: 'دهانات بالدمام | تنفيذ جميع أنواع الدهانات',
   description:
-    'تنفيذ أرقى الدهانات الداخلية والخارجية بالرياض بدهانات جوتن والجزيرة، دهانات بروفايل، جرافيت، رشة أمريكية، ودهانات إيبوكسي بضمان معتمد.',
+    'تنفيذ أرقى الدهانات الداخلية والخارجية بالدمام بدهانات جوتن والجزيرة، دهانات بروفايل، جرافيت، رشة أمريكية، ودهانات إيبوكسي بضمان معتمد.',
   alternates: {
     canonical: '/services/paints-coatings/',
   },
   openGraph: {
-    title: 'دهانات بالرياض | مؤسسة لمسة إتقان للمقاولات العامة',
+    title: 'دهانات بالدمام | لمسة إتقان للمقاولات العامة',
     description:
-      'تنفيذ أرقى الدهانات بالرياض بخامات جوتن والجزيرة الأصلية، بروفايل وجرافيت وإيبوكسي للفلل والواجهات.',
+      'تنفيذ أرقى الدهانات بالدمام بخامات جوتن والجزيرة الأصلية، بروفايل وجرافيت وإيبوكسي للفلل والواجهات.',
     url: '/services/paints-coatings/',
-    images: [{ url: '/images/services/paints-coatings/main.jpg', alt: 'دهانات - مؤسسة لمسة إتقان بالرياض' }],
+    images: [{ url: '/images/services/paints-coatings/main.jpg', alt: 'دهانات - لمسة إتقان بالدمام' }],
   },
 };
 

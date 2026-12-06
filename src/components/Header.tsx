@@ -70,7 +70,7 @@ export default function Header() {
           <div className="flex items-center gap-3">
             <span className="flex items-center gap-1.5 text-olive-200">
               <MapPin className="w-3.5 h-3.5 text-bronze-400 shrink-0" />
-              <span className="truncate">التنفيذ في الرياض</span>
+              <span className="truncate">التنفيذ في الدمام</span>
             </span>
             <span className="hidden md:flex items-center gap-1.5 text-olive-300">
               <Clock className="w-3.5 h-3.5 text-bronze-400 shrink-0" />
@@ -172,7 +172,7 @@ export default function Header() {
                   <div className="bg-olive-950 rounded-2xl shadow-luxury-hover border border-bronze-500/25 p-3 overflow-hidden">
                     <div className="px-3 py-2 border-b border-olive-800 flex items-center justify-between mb-2">
                       <span className="text-xs font-bold text-bronze-300">
-                        خدمات مؤسسة لمسة إتقان
+                        خدمات لمسة إتقان
                       </span>
                       <Link
                         href="/services"

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'لوحة تحكم إعلانات جوجل والتحليلات | مؤسسة لمسة إتقان',
+  title: 'لوحة تحكم إعلانات جوجل والتحليلات | لمسة إتقان',
   robots: {
     index: false,
     follow: false,

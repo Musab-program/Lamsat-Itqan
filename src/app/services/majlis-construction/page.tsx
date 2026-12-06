@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent';
 import { notFound } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: 'بناء مجالس بالرياض | مجالس خارجية وديوانيات تسليم مفتاح',
+  title: 'بناء مجالس بالدمام | مجالس خارجية وديوانيات تسليم مفتاح',
   description:
-    'تصميم وبناء مجالس بالرياض بأعلى جودة؛ مجالس خارجية فاخرة وديوانيات تراثية ومودرن عظم وتشطيب تسليم مفتاح مع الضمان الشامل.',
+    'تصميم وبناء مجالس بالدمام بأعلى جودة؛ مجالس خارجية فاخرة وديوانيات تراثية ومودرن عظم وتشطيب تسليم مفتاح مع الضمان الشامل.',
   alternates: {
     canonical: '/services/majlis-construction/',
   },
   openGraph: {
-    title: 'بناء مجالس بالرياض | مؤسسة لمسة إتقان للمقاولات العامة',
+    title: 'بناء مجالس بالدمام | لمسة إتقان للمقاولات العامة',
     description:
-      'بناء وتشييد المجالس الخارجية والديوانيات بالرياض تسليم مفتاح بخرسانة مسلحة أو هياكل عازلة وتشطيب ملكي.',
+      'بناء وتشييد المجالس الخارجية والديوانيات بالدمام تسليم مفتاح بخرسانة مسلحة أو هياكل عازلة وتشطيب ملكي.',
     url: '/services/majlis-construction/',
-    images: [{ url: '/images/services/majlis-construction/main.jpg', alt: 'بناء مجالس - مؤسسة لمسة إتقان بالرياض' }],
+    images: [{ url: '/images/services/majlis-construction/main.jpg', alt: 'بناء مجالس - لمسة إتقان بالدمام' }],
   },
 };
 

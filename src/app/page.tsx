@@ -26,12 +26,12 @@ export default function HomePage() {
             {/* Direct Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-olive-900/90 text-bronze-300 border border-bronze-500/30 text-xs font-bold shadow-sm">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>مؤسسة معتمدة رسمياً | التنفيذ في الرياض</span>
+              <span>جودة معتمدة رسمياً | التنفيذ في الدمام</span>
             </div>
 
             {/* Main Title */}
             <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
-              مؤسسة <span className="bronze-text-gradient">لمسة إتقان</span> للمقاولات العامة
+              <span className="bronze-text-gradient">لمسة إتقان</span> للمقاولات العامة
               <span className="block text-lg sm:text-2xl lg:text-3xl text-olive-200 font-bold mt-3">
                 دهانات • عوازل • ديكورات • ترميم • بناء مجالس • سواتر ومظلات
               </span>
@@ -111,7 +111,7 @@ export default function HomePage() {
           <div className="space-y-1.5 text-center md:text-right">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bronze-500/15 text-bronze-300 text-xs font-bold border border-bronze-500/30">
               <Sparkles className="w-3.5 h-3.5 text-bronze-400" />
-              <span>جاهزون للتنفيذ الفوري في كافة أحياء الرياض</span>
+              <span>جاهزون للتنفيذ الفوري في كافة أحياء الدمام</span>
             </div>
             <h3 className="font-display text-xl sm:text-2xl font-black text-white">
               هل تحتاج استشارة فنية أو عرض سعر تفصيلي لمشروعك؟
@@ -154,7 +154,7 @@ export default function HomePage() {
               <span>معايير التنفيذ والالتزام الهندسي</span>
             </div>
             <h2 className="font-display text-2xl sm:text-3xl font-black text-white">
-              منهجية العمل والضمان لدى مؤسسة لمسة إتقان
+              منهجية العمل والضمان لدى لمسة إتقان
             </h2>
             <p className="text-xs sm:text-sm text-olive-300">
               خطوات مدروسة من أول اتصال وحتى استلام المشروع بضمان رسمي موثق
@@ -234,16 +234,16 @@ export default function HomePage() {
                 من نحن ورؤيتنا
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-black text-olive-950">
-                خبرة عملية وتنفيذ هندسي راقٍ في الرياض
+                خبرة عملية وتنفيذ هندسي راقٍ في الدمام
               </h2>
               <p className="text-sm text-olive-800/85 leading-relaxed">
-                مؤسسة لمسة إتقان للمقاولات العامة والتشطيبات — متخصصة في تنفيذ أعمال الدهانات، العوازل، الديكورات، الترميم، بناء المجالس، والسواتر والمظلات. نعتمد على كوادر فنية مدربة وخامات معتمدة تضمن الجودة والمتانة.
+                لمسة إتقان للمقاولات العامة والتشطيبات — متخصصة في تنفيذ أعمال الدهانات، العوازل، الديكورات، الترميم، بناء المجالس، والسواتر والمظلات. نعتمد على كوادر فنية مدربة وخامات معتمدة تضمن الجودة والمتانة.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs font-bold text-olive-950">
                 <div className="bg-stonebg-50 p-3.5 rounded-2xl border border-stonebg-200 flex items-center gap-2">
                   <span className="text-base">📍</span>
-                  <span>التنفيذ في كافة أحياء الرياض</span>
+                  <span>التنفيذ في كافة أحياء الدمام</span>
                 </div>
                 <div className="bg-stonebg-50 p-3.5 rounded-2xl border border-stonebg-200 flex items-center gap-2">
                   <span className="text-base">📑</span>

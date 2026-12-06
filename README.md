@@ -1,6 +1,6 @@
-# مؤسسة لمسة إتقان للمقاولات العامة | Lamsat Itqan General Contracting Est.
+# لمسة إتقان للمقاولات العامة | Lamsat Itqan General Contracting
 
-موقع تعريفي وتسويقي متكامل لـ **مؤسسة لمسة إتقان للمقاولات العامة** في مدينة **الرياض**، مبني باستخدام `Next.js 14` (`App Router` + `Static HTML Export`) و `TypeScript` و `Tailwind CSS`، ومجهز بالكامل لحملات `Google Ads` وتحليلات `Google Analytics 4` وأرشفة `Google Search Console`.
+موقع تعريفي وتسويقي متكامل لـ **لمسة إتقان للمقاولات العامة** في مدينة **الدمام**، مبني باستخدام `Next.js 14` (`App Router` + `Static HTML Export`) و `TypeScript` و `Tailwind CSS`، ومجهز بالكامل لحملات `Google Ads` وتحليلات `Google Analytics 4` وأرشفة `Google Search Console`.
 
 ---
 
@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td align="center">
-      <img src="docs/screenshots/01-home-hero.jpg" width="210" alt="الواجهة الرئيسية - مؤسسة لمسة إتقان" />
+      <img src="docs/screenshots/01-home-hero.jpg" width="210" alt="الواجهة الرئيسية - لمسة إتقان" />
       <br />
       <sub><b>الواجهة الرئيسية والهيرو</b></sub>
     </td>
@@ -41,7 +41,7 @@
   - الزيتوني الملكي الداكن (`#0D1611`، `#17261E`)، البرونزي الذهبي (`#CCA156`، `#DAB97A`)، وخلفية الحجر الفاتح (`#FAF9F6`).
   - خطوط عربية احترافية: `Tajawal` للعناوين و `IBM Plex Sans Arabic` للنصوص.
 - **نطاق التنفيذ والتواصل المباشر:**
-  - تغطية مخصصة لمدينة **الرياض** وضواحيها (شمال، شرق، وسط، غرب، جنوب الرياض، والدرعية).
+  - تغطية مخصصة لمدينة **الدمام** وضواحيها (شمال، شرق، وسط، غرب، وجنوب الدمام).
   - رقم الجوال والواتساب الرسمي: `055 954 0170` (`+966559540170`) مع مكون `<LtrPhone />` لتثبيت عرض الأرقام من اليسار لليمين (`dir-ltr`) دون تشويه ثنائي الاتجاه.
 - **الخدمات الست المتخصصة:**
   1. `دهانات` (`/services/paints-coatings/`)
@@ -80,8 +80,8 @@
 
 ## 🔍 تحسين محركات البحث والبيانات الوصفية (`SEO & Metadata`)
 
-- بيانات `Metadata` و `OpenGraph` و `Twitter Cards` و `Canonical URLs` مخصصة للصفحة الرئيسية ولكل صفحة خدمة بالرياض مع صورها المعتمدة.
-- بيانات مهيكلة (`JSON-LD`) من نوع `HomeAndConstructionBusiness` مرتبطة بنطاق مدينة الرياض (`Riyadh`) والخدمات الست.
+- بيانات `Metadata` و `OpenGraph` و `Twitter Cards` و `Canonical URLs` مخصصة للصفحة الرئيسية ولكل صفحة خدمة بالدمام مع صورها المعتمدة.
+- بيانات مهيكلة (`JSON-LD`) من نوع `HomeAndConstructionBusiness` مرتبطة بنطاق مدينة الدمام (`Dammam`) والخدمات الست.
 - ملف تطبيق الويب `public/manifest.json`، وملف `public/sitemap.xml`، وملف `public/robots.txt`.
 - أيقونات متكاملة محدثة (`public/favicon.ico`، `public/icon.png`، `public/images/icon.png`).
 
@@ -94,7 +94,7 @@
 │   └── screenshots/                  # لقطات شاشة التوثيق (للعرض في GitHub فقط ولا تدخل في out/)
 ├── public/
 │   ├── images/
-│   │   ├── icon.png                  # شعار المؤسسة (512x512)
+│   │   ├── icon.png                  # شعار لمسة إتقان (512x512)
 │   │   └── services/                 # مجلدات صور الخدمات الست (49 صورة)
 │   ├── favicon.ico                   # أيقونة التبويب متعددة المقاسات
 │   ├── icon.png                      # أيقونة الموقع والـ OpenGraph
@@ -106,7 +106,7 @@
 ├── src/
 │   ├── app/
 │   │   ├── admin/                    # لوحة تحكم المشرف وإعدادات التتبع
-│   │   ├── contact/                  # صفحة التواصل وتغطية أحياء الرياض والأسئلة الشائعة
+│   │   ├── contact/                  # صفحة التواصل وتغطية أحياء الدمام والأسئلة الشائعة
 │   │   ├── services/                 # صفحة كافة الخدمات + 6 مسارات تفصيلية للخدمات
 │   │   ├── globals.css               # الأنماط العامة والاتجاه RTL والحركات
 │   │   ├── layout.tsx                # التخطيط الرئيسي، Metadata، Viewport، و JSON-LD
@@ -128,7 +128,7 @@
 │   ├── config/
 │   │   └── tracking.ts               # أنواع ودوال تنظيف واستخراج معرفات التتبع
 │   └── data/
-│       ├── companyInfo.ts            # بيانات المؤسسة والمطور المعتمدة
+│       ├── companyInfo.ts            # بيانات التواصل والمطور المعتمدة
 │       └── servicesData.ts           # بيانات ومواصفات وصور الخدمات الست
 ├── next.config.mjs                   # إعداد التصدير الثابت (output: 'export')
 ├── package.json
@@ -172,7 +172,7 @@ http://localhost:3000
 
 ## 📞 بيانات التواصل والتطوير
 
-- **الجهة المالكة:** مؤسسة لمسة إتقان للمقاولات العامة (`Lamsat Itqan General Contracting Est.`)
-- **النطاق الجغرافي:** مدينة الرياض، المملكة العربية السعودية
+- **الجهة المالكة:** لمسة إتقان للمقاولات العامة (`Lamsat Itqan General Contracting`)
+- **النطاق الجغرافي:** مدينة الدمام، المملكة العربية السعودية
 - **الهاتف والواتساب:** `055 954 0170` (`+966559540170`)
 - **التصميم والتطوير:** `Designed & Developed by` [`MULTI CREATIVES`](https://multi-creative.vercel.app/) | `+967 779 628 873`
