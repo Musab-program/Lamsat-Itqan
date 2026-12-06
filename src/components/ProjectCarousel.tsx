@@ -98,8 +98,8 @@ export default function ProjectCarousel() {
           serviceSlug: service.slug,
           serviceTitle: service.title,
           imageUrl: service.coverImage,
-          title: `${service.title} — تنفيذ مؤسسة لمسة إتقان`,
-          alt: `${service.title} - مؤسسة لمسة إتقان للمقاولات العامة`,
+          title: `${service.title} — تنفيذ لمسة إتقان`,
+          alt: `${service.title} - لمسة إتقان للمقاولات العامة`,
           highlight: highlights[0],
         });
       }
@@ -213,7 +213,7 @@ export default function ProjectCarousel() {
               <span>معرض المشاريع والأعمال الميدانية</span>
             </div>
             <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-olive-950">
-              جولة مصورة في إنجازات مؤسسة لمسة إتقان
+              جولة مصورة في إنجازات لمسة إتقان
             </h2>
             <p className="text-xs sm:text-sm text-olive-700/80 max-w-2xl">
               تصفح نماذج حية وموثقة لأعمال الدهانات، العوازل، الديكورات، الترميم، بناء المجالس، والسواتر والمظلات.
@@ -358,7 +358,7 @@ export default function ProjectCarousel() {
 
                 <a
                   href={`${companyInfo.whatsappUrl}?text=${encodeURIComponent(
-                    `السلام عليكم، اطلعت على معرض أعمالكم في موقع مؤسسة لمسة إتقان وأرغب في استشارة وتسعيرة لخدمة: ${currentItem.serviceTitle}`
+                    `السلام عليكم، اطلعت على معرض أعمالكم في موقع لمسة إتقان وأرغب في استشارة وتسعيرة لخدمة: ${currentItem.serviceTitle}`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -474,7 +474,7 @@ export default function ProjectCarousel() {
                 {safeIndex + 1} / {filteredItems.length}
               </span>
               <span className="text-xs sm:text-sm font-bold text-white hidden sm:inline">
-                {currentItem.serviceTitle} — مؤسسة لمسة إتقان
+                {currentItem.serviceTitle} — لمسة إتقان
               </span>
             </div>
 

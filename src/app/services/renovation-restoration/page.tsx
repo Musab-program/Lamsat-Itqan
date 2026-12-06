@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent';
 import { notFound } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: 'ترميم بالرياض | ترميم وصيانة الفلل والمباني',
+  title: 'ترميم بالدمام | ترميم وصيانة الفلل والمباني',
   description:
-    'خدمات ترميم بالرياض للمباني والفلل، معالجة التشققات الإنشائية والرطوبة، تجديد الواجهات الخارجية، وتحديث السباكة والكهرباء والأرضيات بضمان معتمد.',
+    'خدمات ترميم بالدمام للمباني والفلل، معالجة التشققات الإنشائية والرطوبة، تجديد الواجهات الخارجية، وتحديث السباكة والكهرباء والأرضيات بضمان معتمد.',
   alternates: {
     canonical: '/services/renovation-restoration/',
   },
   openGraph: {
-    title: 'ترميم بالرياض | مؤسسة لمسة إتقان للمقاولات العامة',
+    title: 'ترميم بالدمام | لمسة إتقان للمقاولات العامة',
     description:
-      'ترميم شامل وصيانة فلل ومباني في كافة أحياء الرياض مع معالجة التصدعات وتحديث السباكة والكهرباء والواجهات.',
+      'ترميم شامل وصيانة فلل ومباني في كافة أحياء الدمام مع معالجة التصدعات وتحديث السباكة والكهرباء والواجهات.',
     url: '/services/renovation-restoration/',
-    images: [{ url: '/images/services/renovation-restoration/main.jpg', alt: 'ترميم - مؤسسة لمسة إتقان بالرياض' }],
+    images: [{ url: '/images/services/renovation-restoration/main.jpg', alt: 'ترميم - لمسة إتقان بالدمام' }],
   },
 };
 

@@ -459,7 +459,7 @@ export default function AdminPage() {
   const handleTestEvent = (type: 'whatsapp_click' | 'phone_call' | 'form_submission') => {
     const result = triggerConversionEvent(type, {
       test_mode: true,
-      trigger_source: 'لوحة المشرف - مؤسسة لمسة إتقان',
+      trigger_source: 'لوحة المشرف - لمسة إتقان',
     });
     const time = new Date().toLocaleTimeString('ar-SA');
     const logItem = result.sent
@@ -612,7 +612,7 @@ export default function AdminPage() {
           </form>
 
           <div className="pt-2 border-t border-stonebg-200 text-xs text-olive-600">
-            مؤسسة لمسة إتقان للمقاولات العامة
+            لمسة إتقان للمقاولات العامة
           </div>
         </div>
       </div>
@@ -631,7 +631,7 @@ export default function AdminPage() {
           <div>
             <span className="text-xs text-bronze-400 font-bold block">إدارة الحملات والتحويلات</span>
             <h1 className="font-display text-2xl font-black text-white">
-              لوحة تحكم إعلانات جوجل والتحليلات — مؤسسة لمسة إتقان
+              لوحة تحكم إعلانات جوجل والتحليلات — لمسة إتقان
             </h1>
           </div>
         </div>

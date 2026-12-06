@@ -69,7 +69,7 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-display text-xl font-black text-white tracking-tight">
-                  مؤسسة <span className="text-bronze-300">لمسة إتقان</span>
+                  <span className="text-bronze-300">لمسة إتقان</span>
                 </span>
                 <p className="text-xs text-olive-300 font-medium">
                   للمقاولات العامة والتشطيبات
@@ -78,7 +78,7 @@ export default function Footer() {
             </div>
 
             <p className="text-xs sm:text-sm text-olive-200/90 leading-relaxed">
-              متخصصة في تنفيذ أعمال الدهانات، العوازل، الديكورات، الترميم، بناء المجالس، والسواتر والمظلات بأعلى جودة في الرياض.
+              متخصصة في تنفيذ أعمال الدهانات، العوازل، الديكورات، الترميم، بناء المجالس، والسواتر والمظلات بأعلى جودة في الدمام.
             </p>
 
             <div className="pt-1">
@@ -129,7 +129,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/#about" className="hover:text-bronze-300 transition-colors block">
-                  عن مؤسسة لمسة إتقان
+                  عن لمسة إتقان
                 </Link>
               </li>
               <li>

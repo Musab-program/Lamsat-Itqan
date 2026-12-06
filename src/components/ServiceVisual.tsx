@@ -81,7 +81,7 @@ export default function ServiceVisual({
   const current = serviceGraphics[slug] || {
     bgGradient: 'from-olive-900 to-olive-950',
     icon: <ShieldCheck className="w-16 h-16 text-bronze-400" />,
-    subtitle: 'أعلى معايير الجودة والضمان في الرياض',
+    subtitle: 'أعلى معايير الجودة والضمان في الدمام',
     badge: 'خدمة معتمدة',
   };
 
@@ -104,7 +104,7 @@ export default function ServiceVisual({
         {/* Crisp Full Uncropped Image */}
         <img
           src={imageUrl}
-          alt={altText || `${title} - مؤسسة لمسة إتقان للمقاولات العامة`}
+          alt={altText || `${title} - لمسة إتقان للمقاولات العامة`}
           onError={() => setImageError(true)}
           loading="lazy"
           className="absolute inset-0 z-[1] w-full h-full object-contain object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out drop-shadow-lg"
@@ -124,7 +124,7 @@ export default function ServiceVisual({
         <div className="hidden sm:flex absolute bottom-3 right-3 left-3 z-10 items-center justify-between text-white">
           <span className="inline-flex items-center gap-1.5 text-[11px] font-bold bg-olive-950/75 backdrop-blur-md px-2.5 py-1 rounded-lg border border-white/10">
             <Camera className="w-3.5 h-3.5 text-bronze-400" />
-            <span>نماذج تنفيذ مؤسسة لمسة إتقان</span>
+            <span>نماذج تنفيذ لمسة إتقان</span>
           </span>
         </div>
       </div>

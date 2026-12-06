@@ -156,7 +156,7 @@ export default function ServicePageContent({ service }: ServicePageContentProps)
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-olive-400">نطاق التنفيذ:</span>
-                  <span className="font-bold text-white">مدينة الرياض وضواحيها</span>
+                  <span className="font-bold text-white">مدينة الدمام وضواحيها</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-olive-400">الضمان:</span>
@@ -520,7 +520,7 @@ export default function ServicePageContent({ service }: ServicePageContentProps)
                   القطاعات ومجالات الاستخدام
                 </h3>
                 <p className="text-xs text-olive-600">
-                  نخدم المشاريع السكنية والتجارية والاستراحات والمجمعات في كافة أحياء الرياض.
+                  نخدم المشاريع السكنية والتجارية والاستراحات والمجمعات في كافة أحياء الدمام.
                 </p>
               </div>
 

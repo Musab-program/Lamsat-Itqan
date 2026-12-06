@@ -17,7 +17,7 @@ export default function QuoteForm({ defaultServiceSlug }: QuoteFormProps) {
     name: '',
     phone: '',
     service: defaultServiceSlug || 'paints-coatings',
-    city: 'الرياض',
+    city: 'الدمام',
     approximateSize: '',
     notes: '',
   });
@@ -44,7 +44,7 @@ export default function QuoteForm({ defaultServiceSlug }: QuoteFormProps) {
         `📍 المدينة/الموقع: ${formData.city}\n` +
         `📐 المساحة/المقاس التقريبي: ${formData.approximateSize || 'غير محدد'}\n` +
         `📝 ملاحظات إضافية: ${formData.notes || 'لا يوجد'}\n\n` +
-        `شكراً لكم (عبر موقع مؤسسة لمسة إتقان للمقاولات العامة)`
+        `شكراً لكم (عبر موقع لمسة إتقان للمقاولات العامة)`
     );
 
     const whatsappUrl = `${companyInfo.whatsappUrl}?text=${message}`;
@@ -160,12 +160,12 @@ export default function QuoteForm({ defaultServiceSlug }: QuoteFormProps) {
 
             <div>
               <label className="block text-xs font-bold text-olive-900 mb-1">
-                الحي / موقع العمل بالرياض *
+                الحي / موقع العمل بالدمام *
               </label>
               <input
                 type="text"
                 required
-                placeholder="مثال: حي النرجس، الملقا، الياسمين، الشفا..."
+                placeholder="مثال: حي الشاطئ، الفيصلية، الشعلة، أحد..."
                 value={formData.city}
                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-stonebg-200 focus:ring-2 focus:ring-olive-900 focus:outline-none text-xs text-olive-950 bg-stonebg-50"
